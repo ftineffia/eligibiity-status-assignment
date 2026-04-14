@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eligibility Status</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CHECK YOUR ELIGIBILITY STATUS</h1>
+
+    <h2>About This Page</h2>
+    <p>You need to check your availability of getting subsidy.</p>
+    <p>Please fill in your IC number to proceed.</p>
+    <form id="eligibility-form">
+        <label for="ic-number">IC Number:</label >
+        <input type="text" id="ic-number" name="ic-number" required placeholder="12 digits number">
+        <br><button type="submit">Check</button>
+
+    <p id="result"></p>
+    <button id="verify-btn" style="display:none;">Verify Eligibility</button>
+
+    <script src="script.js"></script>
+    <footer>
+        <p>&copy; 2025 Prototype.</p>
+    </footer>
+</body>
+</html>
